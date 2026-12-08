@@ -189,6 +189,40 @@ function LunchBuilder({ onClose, onAdd }) {
   );
 }
 
+const weekDays = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo'];
+
+function dailyGroups(dishes) {
+  const grouped = Object.fromEntries(weekDays.map(day => [day, []]));
+  const undated = [];
+  for (const item of dishes) {
+    const [schedule, ...description] = item.desc.split(' • ');
+    const days = schedule.split(' e ').map(fold);
+    const matches = weekDays.filter(day => days.includes(fold(day)));
+    if (!matches.length) undated.push(item);
+    for (const day of matches) grouped[day].push({ ...item, desc: description.join(' • ') });
+  }
+  return [...Object.entries(grouped), ['Dia a confirmar', undated]].filter(([, dishes]) => dishes.length);
+}
+
+function MenuProduct({ item, showCategory, grouped, onChoose }) {
+  const photo = foodPhoto(item);
+  const Heading = grouped ? 'h4' : 'h3';
+  return (
+    <article className="product">
+      {photo ? <img className="food-photo" src={photo} alt="" width="96" height="72" loading="lazy" decoding="async" /> : <div className="food-photo" aria-hidden="true" />}
+      <div className="product-copy">
+        {showCategory && <p className="product-category">{item.cat}</p>}
+        <Heading>{item.title}</Heading>
+        {item.desc && <p>{item.desc}</p>}
+      </div>
+      <div className="product-bottom">
+        <span>{item.variable && <small>A partir de </small>}<strong>{price(item.cents)}</strong></span>
+        <button className="add" aria-label={`Adicionar ${item.title}`} onClick={() => onChoose(item)}><Plus /><span>Adicionar</span></button>
+      </div>
+    </article>
+  );
+}
+
 function App() {
   const [category, setCategory] = useState(categories[0]);
   const [search, setSearch] = useState('');
@@ -199,6 +233,7 @@ function App() {
   const categoryTabs = useRef(null);
   const query = fold(search.trim());
   const filtered = items.filter(item => query ? item.search.includes(query) : !category || item.cat === category);
+  const groups = !query && category === 'Pratos do dia' ? dailyGroups(filtered) : [[null, filtered]];
   const subtotal = cart.reduce((sum, line) => sum + line.cents * line.quantity, 0);
   const count = cart.reduce((sum, line) => sum + line.quantity, 0);
 
@@ -236,6 +271,11 @@ function App() {
       return [...updated.values()];
     });
     setNotice({ name });
+  }
+
+  function chooseItem(item) {
+    if (item.groups.length) setModal(item);
+    else add(buildLine({ id: item.id, picks: [], quantity: 1 }));
   }
 
   function add(line) {
@@ -336,20 +376,11 @@ function App() {
             {filtered.length > 0 && <p className="photo-note">Fotos ilustrativas. Algumas representam a categoria.</p>}
             <ViewTransition key={category ?? 'all'} default="none" enter="catalog-change" exit="catalog-change">
               <div className="products">
-                {filtered.map(item => (
-                  <article className="product" key={item.id}>
-                    {foodPhoto(item) ? <img className="food-photo" src={foodPhoto(item)} alt="" width="96" height="72" loading="lazy" decoding="async" /> : <div className="food-photo" aria-hidden="true" />}
-                    <div className="product-copy">
-                      {(!category || query) && <p className="product-category">{item.cat}</p>}
-                      <h3>{item.title}</h3>
-                      {item.desc && <p>{item.desc}</p>}
-                    </div>
-                    <div className="product-bottom">
-                      <span>{item.variable && <small>A partir de </small>}<strong>{price(item.cents)}</strong></span>
-                      <button className="add" aria-label={`Adicionar ${item.title}`}
-                        onClick={() => item.groups.length ? setModal(item) : add(buildLine({ id: item.id, picks: [], quantity: 1 }))}><Plus /><span>Adicionar</span></button>
-                    </div>
-                  </article>
+                {groups.map(([day, dishes]) => (
+                  <div className={day ? 'menu-day' : undefined} key={day ?? 'items'}>
+                    {day && <h3>{day}</h3>}
+                    {dishes.map(item => <MenuProduct key={item.id} item={item} showCategory={!category || Boolean(query)} grouped={Boolean(day)} onChoose={chooseItem} />)}
+                  </div>
                 ))}
               </div>
             </ViewTransition>

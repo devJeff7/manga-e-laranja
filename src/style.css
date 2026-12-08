@@ -64,7 +64,7 @@ svg { width: 19px; height: 19px; stroke-width: 1.85; flex: none; }
 .results-heading h2 { color: var(--red); font-size: clamp(2.35rem, 5.5vw, 3.85rem); }
 .results-heading span { color: var(--muted); font-size: .87rem; font-weight: 750; white-space: nowrap; }
 .product { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; min-height: 68px; border-bottom: 1px solid var(--line); }
-.product h3 { font-size: clamp(1rem, 2.3vw, 1.15rem); font-weight: 850; line-height: 1.3; }
+.product :is(h3, h4) { margin: 0; font-size: clamp(1rem, 2.3vw, 1.15rem); font-weight: 850; line-height: 1.3; }
 .product p { color: var(--muted); font-size: .88rem; margin-top: 3px; }
 .product .product-category { margin: 0 0 3px; font-size: .76rem; font-weight: 750; }
 .product-bottom { display: flex; flex: none; align-items: center; gap: clamp(10px, 2vw, 22px); }
@@ -222,3 +222,6 @@ legend { padding: 0 0 5px; font-weight: 850; }
 .category-directory button { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; padding: 7px 9px; text-align: left; border: 0; border-bottom: 1px solid var(--line); background: transparent; }
 .category-directory button:hover { background: #f1e1c6; }
 .category-directory button[aria-pressed=true] { color: var(--red); font-weight: 850; }
+
+.menu-day { margin-top: 18px; }
+.menu-day > h3 { padding: 8px 12px; background: #f1e1c6; color: var(--red); font: 700 1.45rem/1.1 var(--display); border-bottom: 1px solid var(--line); }
