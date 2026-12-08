@@ -1,0 +1,3363 @@
+[
+  {
+    "cat": "Pratos diários",
+    "name": "01 · Salmão",
+    "cents": 5200,
+    "desc": "Arroz e legumes",
+    "groups": [
+      [
+        "Molho",
+        [
+          "Alcaparras",
+          "Maracujá"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "02 · Minicontra",
+    "cents": 3500,
+    "desc": "Arroz, feijão e fritas",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "03 · Filé de frango",
+    "cents": 3000,
+    "desc": "Arroz, feijão e legumes",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "04 · Calabresa toscana",
+    "cents": 3000,
+    "desc": "Arroz, feijão, fritas e ovo",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "05 · Omelete",
+    "cents": 3200,
+    "desc": "Arroz, feijão e fritas",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "06 · Dois hambúrgueres com queijo",
+    "cents": 3000,
+    "desc": "Arroz, feijão e fritas",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "07 · Filé mignon",
+    "cents": 5000,
+    "desc": "Arroz, feijão e purê",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "08 · Picanha à brasileira",
+    "cents": 5200,
+    "desc": "Arroz, feijão, fritas e farofa",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "09 · Contra-filé",
+    "cents": 4800,
+    "desc": "Arroz, feijão e fritas",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "10 · Filé de frango à milanesa",
+    "cents": 3600,
+    "desc": "Arroz, feijão e purê",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "11 · Filé de frango à parmegiana",
+    "cents": 4100,
+    "desc": "Arroz e fritas",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "12 · Bife à milanesa",
+    "cents": 4100,
+    "desc": "Arroz, feijão e fritas",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "13 · Bife à parmegiana",
+    "cents": 4600,
+    "desc": "Arroz e fritas",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "14 · Filé mignon à milanesa",
+    "cents": 5600,
+    "desc": "Arroz, feijão e fritas",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "15 · Filé mignon à parmegiana",
+    "cents": 6100,
+    "desc": "Arroz e fritas",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "16 · Strogonoff de carne",
+    "cents": 3500,
+    "desc": "Arroz e batata palha",
+    "groups": []
+  },
+  {
+    "cat": "Pratos diários",
+    "name": "17 · Strogonoff de frango",
+    "cents": 3100,
+    "desc": "Arroz e batata palha",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Virado à paulista",
+    "cents": 3600,
+    "desc": "Segunda • Arroz, tutu, couve, torresmo, calabresa, bisteca e ovo",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Frango à milanesa com creme de milho",
+    "cents": 3900,
+    "desc": "Segunda • Arroz e legumes",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Carne de panela",
+    "cents": 3000,
+    "desc": "Segunda • Arroz, feijão e legumes",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Filé de coxa",
+    "cents": 3300,
+    "desc": "Terça • Arroz, feijão e batata gratinada",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Bife à rolê",
+    "cents": 3400,
+    "desc": "Terça • Arroz, feijão e purê",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Angus Beef 350 g",
+    "cents": 5200,
+    "desc": "Terça • Arroz, feijão e fritas",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Feijoada tradicional",
+    "cents": 3800,
+    "desc": "Quarta e sábado",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Feijoada light",
+    "cents": 4000,
+    "desc": "Quarta e sábado • Costela, carne seca e paio",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Costela ao molho",
+    "cents": 3300,
+    "desc": "Quarta • Arroz, feijão e batata cozida",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Espaguete alho e óleo com brócolis e picanha",
+    "cents": 5400,
+    "desc": "Quinta",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Espaguete alho e óleo com brócolis",
+    "cents": 3600,
+    "desc": "Quinta",
+    "groups": [
+      [
+        "Carne",
+        [
+          "Calabresa",
+          "Minicontra",
+          "Filé de frango",
+          "Almôndegas",
+          "Frango assado"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Nhoque",
+    "cents": 3400,
+    "desc": "Quinta",
+    "groups": [
+      [
+        "Carne",
+        [
+          "Calabresa",
+          "Minicontra",
+          "Filé de frango",
+          "Almôndegas",
+          "Frango assado"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Espaguete ao molho sugo",
+    "cents": 3400,
+    "desc": "Quinta",
+    "groups": [
+      [
+        "Carne",
+        [
+          "Calabresa",
+          "Minicontra",
+          "Filé de frango",
+          "Almôndegas",
+          "Frango assado"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Lasanha à moda",
+    "cents": 3600,
+    "desc": "Quinta",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Arroz",
+          "Fritas"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Frango assado",
+    "cents": 3200,
+    "desc": "Quinta • Arroz, feijão e purê",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Filé de peixe ao molho de camarão",
+    "cents": 3800,
+    "desc": "Sexta • Arroz à grega, feijão e purê",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Filé de frango recheado com Catupiry",
+    "cents": 4000,
+    "desc": "Sexta • Arroz, feijão e fritas",
+    "groups": []
+  },
+  {
+    "cat": "Pratos do dia",
+    "name": "Costelinha com feijão tropeiro",
+    "cents": 3500,
+    "desc": "Sexta • Arroz e torresmo",
+    "groups": []
+  },
+  {
+    "cat": "Massas e saladas",
+    "name": "Panqueca",
+    "cents": 2900,
+    "desc": "",
+    "groups": [
+      [
+        "Recheio",
+        [
+          "Carne",
+          "Frango",
+          "Calabresa",
+          "Três queijos",
+          "Pizza"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Massas e saladas",
+    "name": "Lasanha",
+    "cents": 2900,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Massas e saladas",
+    "name": "Salada mista",
+    "cents": 1200,
+    "desc": "Alface, tomate, pepino e cebola",
+    "groups": []
+  },
+  {
+    "cat": "Massas e saladas",
+    "name": "Salada completa",
+    "cents": 3000,
+    "desc": "Alface, tomate, cebola, brócolis, cenoura, ervilha, milho, batata, queijo, presunto e ovos de codorna",
+    "groups": []
+  },
+  {
+    "cat": "Massas e saladas",
+    "name": "Salada completa com filé de frango",
+    "cents": 3800,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Massas e saladas",
+    "name": "Salada completa com minicontra",
+    "cents": 4300,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Minicontra",
+    "cents": 2400,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Filé de frango",
+    "cents": 1900,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Calabresa",
+    "cents": 1900,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Contra-filé",
+    "cents": 4000,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Picanha",
+    "cents": 4200,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Salmão",
+    "cents": 4500,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Omelete",
+    "cents": 2200,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Ovo",
+    "cents": 350,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Arroz",
+    "cents": 1200,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Feijão",
+    "cents": 1200,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Porção de fritas",
+    "cents": 3200,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Meia porção de fritas",
+    "cents": 2200,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Legumes",
+    "cents": 1200,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Grelhados e porções",
+    "name": "Purê",
+    "cents": 1200,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Americano",
+    "cents": 2100,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Bauru",
+    "cents": 2000,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Misto",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Misto quente com requeijão",
+    "cents": 2200,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Churrasco",
+    "cents": 2600,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Churrasco com queijo ou vinagrete",
+    "cents": 2700,
+    "desc": "",
+    "groups": [
+      [
+        "Escolha",
+        [
+          "Queijo",
+          "Vinagrete"
+        ]
+      ],
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Churrasco com queijo e vinagrete",
+    "cents": 2800,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Calabresa",
+    "cents": 2200,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Calabresa com queijo ou vinagrete",
+    "cents": 2300,
+    "desc": "",
+    "groups": [
+      [
+        "Escolha",
+        [
+          "Queijo",
+          "Vinagrete"
+        ]
+      ],
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Calabresa com queijo e vinagrete",
+    "cents": 2400,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Frango",
+    "cents": 2200,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Frango com queijo ou vinagrete",
+    "cents": 2300,
+    "desc": "",
+    "groups": [
+      [
+        "Escolha",
+        [
+          "Queijo",
+          "Vinagrete"
+        ]
+      ],
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Frango com queijo e vinagrete",
+    "cents": 2400,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Mortadela Ouro Perdigão",
+    "cents": 2200,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Mortadela com queijo",
+    "cents": 2300,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Peito de peru",
+    "cents": 2500,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Peito de peru com queijo",
+    "cents": 2600,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Peito de peru com queijo e salada",
+    "cents": 2700,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Queijo quente",
+    "cents": 2000,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Queijo Minas",
+    "cents": 2000,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Salame",
+    "cents": 3200,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Salame com queijo",
+    "cents": 3300,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Filé mignon",
+    "cents": 3900,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Filé mignon com queijo",
+    "cents": 4000,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "Hambúrguer",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "X-Salada",
+    "cents": 2100,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "X-Maionese",
+    "cents": 2100,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "X-Bacon",
+    "cents": 2200,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "X-Bacon Salada",
+    "cents": 2300,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "X-Egg",
+    "cents": 2100,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "X-Egg Salada",
+    "cents": 2200,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "X-Búrguer",
+    "cents": 2000,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Lanches e sanduíches",
+    "name": "X-Tudo",
+    "cents": 2600,
+    "desc": "",
+    "groups": [
+      [
+        "Acompanhamento",
+        [
+          "Sem adicional",
+          "Batata frita@12"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Batata doce no prato",
+    "name": "Queijo Minas e salada",
+    "cents": 2800,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Batata doce no prato",
+    "name": "Peito de peru, queijo Minas e salada",
+    "cents": 2900,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Batata doce no prato",
+    "name": "Filé de frango e salada",
+    "cents": 2900,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Batata doce no prato",
+    "name": "Filé de frango, queijo Minas e salada",
+    "cents": 3600,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Batata doce no prato",
+    "name": "Filé mignon e salada",
+    "cents": 4000,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Batata doce no prato",
+    "name": "Filé mignon, queijo Minas e salada",
+    "cents": 4200,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Beirutes",
+    "name": "Peito de peru",
+    "cents": 3600,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Beirutes",
+    "name": "Americano",
+    "cents": 3600,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Beirutes",
+    "name": "Filé de frango",
+    "cents": 3600,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Beirutes",
+    "name": "Calabresa",
+    "cents": 3600,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Beirutes",
+    "name": "Dois hambúrgueres",
+    "cents": 3600,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Beirutes",
+    "name": "Contra-filé",
+    "cents": 4600,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Beirutes",
+    "name": "Filé mignon",
+    "cents": 5800,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Beirutes",
+    "name": "Picanha",
+    "cents": 5800,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Simples",
+    "cents": 1100,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com manteiga",
+    "cents": 1200,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com queijo",
+    "cents": 2000,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com queijo e presunto",
+    "cents": 2000,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com peito de peru",
+    "cents": 2600,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com peito de peru e queijo Minas",
+    "cents": 2700,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Frango desfiado",
+    "cents": 2100,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Frango desfiado com requeijão ou Catupiry",
+    "cents": 2500,
+    "desc": "",
+    "groups": [
+      [
+        "Escolha",
+        [
+          "Requeijão",
+          "Catupiry"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Frango desfiado com queijo branco",
+    "cents": 2500,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com salame",
+    "cents": 3300,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com salame e queijo branco",
+    "cents": 3400,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com atum",
+    "cents": 2100,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com atum e queijo branco",
+    "cents": 2200,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com dois ovos",
+    "cents": 1600,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com Nutella",
+    "cents": 1950,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com Nutella e uma fruta",
+    "cents": 2150,
+    "desc": "Informe a fruta nas observações",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com Nutella e coco ralado",
+    "cents": 2150,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com leite condensado",
+    "cents": 1550,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com leite condensado e uma fruta",
+    "cents": 1650,
+    "desc": "Informe a fruta nas observações",
+    "groups": []
+  },
+  {
+    "cat": "Tapiocas",
+    "name": "Com leite condensado e coco ralado",
+    "cents": 1650,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Omeletes",
+    "name": "Presunto, queijo, tomate e cebola",
+    "cents": 3100,
+    "desc": "Acompanha alface, tomate e torrada",
+    "groups": []
+  },
+  {
+    "cat": "Omeletes",
+    "name": "Peito de peru e queijo branco",
+    "cents": 3600,
+    "desc": "Acompanha alface, tomate e torrada",
+    "groups": []
+  },
+  {
+    "cat": "Omeletes",
+    "name": "Escarola, tomate seco e parmesão",
+    "cents": 3600,
+    "desc": "Acompanha alface, tomate e torrada",
+    "groups": []
+  },
+  {
+    "cat": "Omeletes",
+    "name": "Escarola com queijo branco",
+    "cents": 3600,
+    "desc": "Acompanha alface, tomate e torrada",
+    "groups": []
+  },
+  {
+    "cat": "Omeletes",
+    "name": "Rúcula, tomate seco e parmesão",
+    "cents": 3600,
+    "desc": "Acompanha alface, tomate e torrada",
+    "groups": []
+  },
+  {
+    "cat": "Omeletes",
+    "name": "Ricota com espinafre",
+    "cents": 3600,
+    "desc": "Acompanha alface, tomate e torrada",
+    "groups": []
+  },
+  {
+    "cat": "Omeletes",
+    "name": "Calabresa, queijo, tomate e cebola",
+    "cents": 3600,
+    "desc": "Acompanha alface, tomate e torrada",
+    "groups": []
+  },
+  {
+    "cat": "Omeletes",
+    "name": "Queijo, Catupiry, parmesão e tomate",
+    "cents": 3600,
+    "desc": "Acompanha alface, tomate e torrada",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Chá quente",
+    "cents": 700,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Café coado",
+    "cents": 450,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Média",
+    "cents": 700,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Chocolate",
+    "cents": 450,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Média de chocolate",
+    "cents": 700,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Choco D’Itália",
+    "cents": 1000,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Expresso pequeno",
+    "cents": 650,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Expresso médio",
+    "cents": 900,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Pão de queijo",
+    "cents": 500,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Pão de queijo com requeijão",
+    "cents": 800,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Pão com manteiga",
+    "cents": 550,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Pão com requeijão",
+    "cents": 800,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Pão com ovo",
+    "cents": 800,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Pão com ovo e requeijão",
+    "cents": 1000,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Matinais",
+    "name": "Pão na chapa com Nutella",
+    "cents": 1100,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Sobremesas",
+    "name": "Salada de frutas",
+    "cents": 1600,
+    "desc": "",
+    "groups": [
+      [
+        "Complemento",
+        [
+          "Sem adicional",
+          "Iogurte@5",
+          "Mel@5",
+          "Granola@5",
+          "Aveia@5",
+          "Suco de laranja@5",
+          "Leite condensado@5",
+          "Creme de leite@5"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sobremesas",
+    "name": "Salada de morango",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Complemento",
+        [
+          "Sem adicional",
+          "Iogurte@5",
+          "Mel@5",
+          "Granola@5",
+          "Aveia@5",
+          "Suco de laranja@5",
+          "Leite condensado@5",
+          "Creme de leite@5"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sobremesas",
+    "name": "Pudim",
+    "cents": 1100,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Sobremesas",
+    "name": "Açaí na tigela",
+    "cents": 2200,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "29 · Abacaxi com gengibre e laranja",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "30 · Abacaxi com hortelã e gengibre",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "31 · Abacaxi com limão",
+    "cents": 1600,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "32 · Abacaxi com hortelã",
+    "cents": 1650,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "33 · Acerola, cenoura e laranja",
+    "cents": 1700,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "34 · Acerola, morango e laranja",
+    "cents": 1700,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "35 · Beterraba, cenoura e laranja",
+    "cents": 1700,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "36 · Caju com água de coco",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "37 · Caju com abacaxi e gengibre",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "38 · Carambola com água de coco",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "39 · Couve com hortelã e laranja",
+    "cents": 1700,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "40 · Couve com hortelã e limão",
+    "cents": 1700,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "41 · Espinafre com manga e laranja",
+    "cents": 1700,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "42 · Goiaba com limão",
+    "cents": 1600,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "43 · Laranja cremosa",
+    "cents": 1750,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "44 · Limão cremoso",
+    "cents": 1750,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "45 · Limão com hortelã",
+    "cents": 1650,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "46 · Limão com laranja",
+    "cents": 1600,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "47 · Maçã verde com laranja",
+    "cents": 1750,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "48 · Maçã verde com água de coco",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "49 · Mamão com cenoura e laranja",
+    "cents": 1700,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "50 · Melancia com gengibre",
+    "cents": 1650,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "51 · Melancia com morango",
+    "cents": 1700,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "52 · Melancia com morango e acerola",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "53 · Melão com hortelã",
+    "cents": 1650,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "54 · Melão com maçã e morango",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "55 · Melão com água de coco",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "56 · Melão com pêssego e limão",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "57 · Manga, maracujá e laranja",
+    "cents": 1850,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "58 · Uva verde com maçã e laranja",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos especiais",
+    "name": "59 · Limonada suíça",
+    "cents": 1900,
+    "desc": "Limão, soda e leite condensado",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Misturas de frutas",
+    "name": "60 · Goiaba, hortelã, água de coco e mel",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Misturas de frutas",
+    "name": "61 · Cenoura, maçã, maracujá e limão",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Misturas de frutas",
+    "name": "62 · Uva, maçã, maracujá e limão",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Misturas de frutas",
+    "name": "63 · Laranja, mel e maracujá",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Misturas de frutas",
+    "name": "64 · Laranja, acerola, mel, gengibre, hortelã e limão",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Misturas de frutas",
+    "name": "65 · Uva roxa e água de coco",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Misturas de frutas",
+    "name": "66 · Kiwi, água de coco, gengibre e mel",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Misturas de frutas",
+    "name": "67 · Hortelã, água de coco, gengibre e mel",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Misturas de frutas",
+    "name": "68 · Açaí, água de coco e maracujá",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Misturas de frutas",
+    "name": "69 · Banana, água de coco e mel",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Misturas de frutas",
+    "name": "70 · Maçã, laranja e água de coco",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Misturas de frutas",
+    "name": "71 · Melão, mamão e água de coco",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Misturas de frutas",
+    "name": "72 · Maracujá, hortelã e alface",
+    "cents": 1900,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "73 · Apodi",
+    "cents": 1900,
+    "desc": "Graviola, banana, maçã, abacate e leite",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "74 · Agú",
+    "cents": 1900,
+    "desc": "Açaí, amendoim, granola, pó e xarope de guaraná",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "75 · Baraúna",
+    "cents": 1900,
+    "desc": "Banana, leite condensado, amendoim e leite",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "76 · Brejinho",
+    "cents": 1900,
+    "desc": "Açaí, banana, aveia e leite",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "77 · Caicó",
+    "cents": 1900,
+    "desc": "Açaí, banana, morango e leite",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "78 · Caraúbas",
+    "cents": 1900,
+    "desc": "Açaí, manga, maçã e leite",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "79 · Encanto",
+    "cents": 1900,
+    "desc": "Morango, maçã e leite condensado",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "80 · Itajá",
+    "cents": 1900,
+    "desc": "Açaí, abacaxi, morango, laranja e xarope de guaraná",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "81 · Macau",
+    "cents": 1900,
+    "desc": "Mamão, banana, maçã, aveia e leite",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "82 · Macaíba",
+    "cents": 1900,
+    "desc": "Laranja, morango, maçã, aveia e leite",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "83 · Mossoró",
+    "cents": 1900,
+    "desc": "Banana, chocolate, aveia e leite condensado",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "84 · Natal",
+    "cents": 1900,
+    "desc": "Melancia, abacaxi, mamão, manga e limão",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "85 · Patú",
+    "cents": 1900,
+    "desc": "Açaí, xarope de guaraná, maracujá e leite",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "86 · Pureza",
+    "cents": 1900,
+    "desc": "Laranja, xarope de guaraná, maracujá e leite",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "87 · Serrinha",
+    "cents": 1900,
+    "desc": "Laranja, acerola e limão",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "88 · Tangará",
+    "cents": 1900,
+    "desc": "Açaí, laranja, pó e xarope de guaraná",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "89 · Vera Cruz",
+    "cents": 1900,
+    "desc": "Morango, acerola, laranja e abacaxi",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos regionais",
+    "name": "90 · Vila Flor",
+    "cents": 1800,
+    "desc": "Laranja, banana e leite condensado",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Vitaminas",
+    "name": "92 · Suco de açaí",
+    "cents": 1600,
+    "desc": "",
+    "groups": [
+      [
+        "Bater com",
+        [
+          "Sem adicional",
+          "Leite@1",
+          "Laranja@1",
+          "Água de coco@3"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Vitaminas",
+    "name": "93 · Suco de açaí com frutas",
+    "cents": 1700,
+    "desc": "",
+    "groups": [
+      [
+        "Bater com",
+        [
+          "Sem adicional",
+          "Leite@1",
+          "Laranja@1",
+          "Água de coco@3"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Vitaminas",
+    "name": "94 · Tiro de açaí",
+    "cents": 2150,
+    "desc": "Açaí, xarope e pó de guaraná, leite em pó, granola, aveia, paçoca, proteína de cálcio, catuaba, marapuama e amendoim",
+    "groups": []
+  },
+  {
+    "cat": "Vitaminas",
+    "name": "95 · Vitamina completa",
+    "cents": 1700,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Vitaminas",
+    "name": "96 · Vitamina completa com laranja",
+    "cents": 1750,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Vitaminas",
+    "name": "97 · Suco de milho verde",
+    "cents": 1850,
+    "desc": "",
+    "groups": []
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "98 · Melão com uva verde",
+    "cents": 1700,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "99 · Hortelã, maçã e melão",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "100 · Manga com couve",
+    "cents": 1650,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "101 · Acerola com água de coco",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "102 · Jabuticaba com água de coco",
+    "cents": 1800,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "103 · Limão, caju, laranja, acerola e água de coco",
+    "cents": 1950,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "104 · Capim-santo com limão",
+    "cents": 1650,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "105 · Capim-santo com abacaxi",
+    "cents": 1650,
+    "desc": "",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "106 · Sítio Novo",
+    "cents": 1950,
+    "desc": "Laranja, abacaxi, manga, espinafre, hortelã e couve",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "107 · Suco verde",
+    "cents": 1950,
+    "desc": "Abacaxi, hortelã, gengibre, couve e água de coco",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "108 · Detox 1",
+    "cents": 1950,
+    "desc": "Maçã verde, abacaxi, couve, pepino e água de coco",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "109 · Detox 2",
+    "cents": 1950,
+    "desc": "Maçã, cenoura, limão, couve, linhaça e água de coco",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "110 · Detox 3",
+    "cents": 1950,
+    "desc": "Abacaxi, gengibre, hortelã, linhaça e água de coco",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "111 · Detox 4",
+    "cents": 1950,
+    "desc": "Limão, maracujá, couve e água de coco",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos funcionais",
+    "name": "112 · Detox rosa",
+    "cents": 1950,
+    "desc": "Morango, laranja, beterraba, hortelã, gengibre e iogurte natural",
+    "groups": [
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "01 · Abacaxi",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "02 · Abacate",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "03 · Ameixa",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "04 · Acerola",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "05 · Amora",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "06 · Banana",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "07 · Cacau",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "08 · Cajá",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "09 · Cupuaçu",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "10 · Carambola",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "11 · Coco",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "12 · Goiaba",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "13 · Graviola",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "14 · Kiwi",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "15 · Limão",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "16 · Laranja",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "17 · Melancia",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "18 · Morango",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "19 · Manga",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "20 · Maracujá",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "21 · Melão",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "22 · Mamão",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "23 · Pêssego",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Sucos naturais",
+    "name": "24 · Tamarindo",
+    "cents": 1500,
+    "desc": "",
+    "groups": [
+      [
+        "Base",
+        [
+          "Água",
+          "Leite@1",
+          "Laranja@1",
+          "Iogurte natural@3",
+          "Água de coco@3"
+        ]
+      ],
+      [
+        "Adicional",
+        [
+          "Sem adicional",
+          "Colágeno@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Frozen",
+    "name": "Cappuccino",
+    "cents": 1300,
+    "desc": "",
+    "groups": [
+      [
+        "Versão",
+        [
+          "Simples",
+          "Completo com chantilly e cobertura@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Frozen",
+    "name": "Cappuccino com baunilha",
+    "cents": 1300,
+    "desc": "",
+    "groups": [
+      [
+        "Versão",
+        [
+          "Simples",
+          "Completo com chantilly e cobertura@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Frozen",
+    "name": "Cappuccino com avelã",
+    "cents": 1300,
+    "desc": "",
+    "groups": [
+      [
+        "Versão",
+        [
+          "Simples",
+          "Completo com chantilly e cobertura@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Frozen",
+    "name": "Chocolate",
+    "cents": 1300,
+    "desc": "",
+    "groups": [
+      [
+        "Versão",
+        [
+          "Simples",
+          "Completo com chantilly e cobertura@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Frozen",
+    "name": "Chocolate com avelã",
+    "cents": 1300,
+    "desc": "",
+    "groups": [
+      [
+        "Versão",
+        [
+          "Simples",
+          "Completo com chantilly e cobertura@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Frozen",
+    "name": "Café",
+    "cents": 1300,
+    "desc": "",
+    "groups": [
+      [
+        "Versão",
+        [
+          "Simples",
+          "Completo com chantilly e cobertura@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Frozen",
+    "name": "Avelã",
+    "cents": 1300,
+    "desc": "",
+    "groups": [
+      [
+        "Versão",
+        [
+          "Simples",
+          "Completo com chantilly e cobertura@4"
+        ]
+      ]
+    ]
+  },
+  {
+    "cat": "Frozen",
+    "name": "Baunilha",
+    "cents": 1300,
+    "desc": "",
+    "groups": [
+      [
+        "Versão",
+        [
+          "Simples",
+          "Completo com chantilly e cobertura@4"
+        ]
+      ]
+    ]
+  }
+]
