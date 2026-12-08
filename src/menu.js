@@ -4,7 +4,9 @@ export const money = new Intl.NumberFormat('pt-BR', { style: 'currency', currenc
 export const price = cents => money.format(cents / 100);
 export const fold = value => value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
 export const whatsappUrl = 'https://wa.me/5511965704400';
-export const mapUrl = 'https://www.google.com/maps/search/?api=1&query=Manga+e+Laranja+L%C3%ADbero+Badar%C3%B3+127';
+export const storeAddress = ['Rua Líbero Badaró, 127', 'Centro, São Paulo – SP', 'CEP 01009-000'];
+export const mapUrl = 'https://www.google.com/maps/search/?api=1&query=' +
+  encodeURIComponent(['Manga e Laranja', ...storeAddress].join(', '));
 export const items = menu.map(item => ({
   ...item,
   id: JSON.stringify([item.cat, item.name]),

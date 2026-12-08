@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { ArrowUpRight, Check, CookingPot, MapPin, Menu, MessageCircle, Minus, Plus, RotateCcw, Search, ShoppingBag, X } from 'lucide-react';
 import '@fontsource/barlow-condensed/latin-700.css';
 import '@fontsource-variable/manrope/wght.css';
-import { buildLine, categories, fold, items, loadLastOrder, lunchDrinks, lunchSuggestions, loadCart, mapUrl, orderUrl, parseChoice, price, saveCart, saveLastOrder, whatsappUrl } from './menu';
+import { buildLine, categories, fold, items, loadLastOrder, lunchDrinks, lunchSuggestions, loadCart, mapUrl, orderUrl, parseChoice, price, saveCart, saveLastOrder, storeAddress, whatsappUrl } from './menu';
 import { foodPhoto } from './food-photos';
 import logo from './assets/logo.jpg';
 import lunch from './assets/almoco.webp';
@@ -365,7 +365,9 @@ function App() {
           </div>
           <section aria-labelledby="footer-location">
             <h2 id="footer-location">Onde estamos</h2>
-            <address>Líbero Badaró, 127</address>
+            <address>
+              {storeAddress.map(line => <div key={line}>{line}</div>)}
+            </address>
             <a href={mapUrl} target="_blank" rel="noopener noreferrer"><MapPin aria-hidden="true" /> Ver no mapa</a>
           </section>
           <section aria-labelledby="footer-orders">
